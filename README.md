@@ -108,8 +108,10 @@ Bu dökümantasyon sürekli gelişen, yaşayan bir organizmadır. Sahada karşı
 ## 📈 Öğrenme Yol Haritası
 Kendi ilerlemenizi takip etmek için [ROADMAP.md](ROADMAP.md) dosyasını kullanabilirsiniz.
 
-## 🛡️ Telif Hakkı ve Kullanım
-Bu içerik **mrzcn** tarafından hazırlanmıştır ve tüm hakları saklıdır. İçerik dijital filigranlar ile korunmaktadır. Detaylar için [LICENSE](LICENSE) dosyasını inceleyiniz.
+## 🛡️ Lisans ve Kullanım
+Bu içerik **mrzcn (Emre Özcan)** tarafından hazırlanmıştır ve [Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0)](LICENSE) ile lisanslanmıştır. Kaynak göstererek (ör. "Emre Özcan / mrzcn – Adan-Zye-Audiocodes" ve bu deponun linki) içeriği kopyalayabilir, uyarlayabilir ve ticari amaç dahil her amaçla kullanabilirsiniz.
+
+Teknik örnekler ve iyi uygulamalar, AudioCodes Türkiye iş ortağı **Nolto Teknoloji A.Ş.** uygulamalarına dayanır. AudioCodes ve ürün adları AudioCodes Ltd.'nin ticari markalarıdır.
 
 ---
 <p align="center">
